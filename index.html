@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منال عبيدات - أميرة قلبي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #fff0f5 0%, #ffe4e1 100%);
+            overflow-x: hidden;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 10px 40px 0 rgba(226, 56, 107, 0.1);
+        }
+
+        .heart-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            color: #ffb7b2;
+            opacity: 0.6;
+            animation: floatUp 15s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+            20% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+        }
+
+        .rose-item {
+            position: fixed;
+            font-size: 2rem;
+            pointer-events: none;
+            z-index: 50;
+            animation: fallDown 4s linear forwards;
+        }
+
+        @keyframes fallDown {
+            0% { transform: translateY(-10vh) rotate(0deg) translateX(0); opacity: 1; }
+            50% { transform: translateY(50vh) rotate(180deg) translateX(20px); }
+            100% { transform: translateY(110vh) rotate(360deg) translateX(-20px); opacity: 0; }
+        }
+
+        .wiggle:hover {
+            animation: wiggle 1s ease-in-out infinite;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        .font-cursive {
+            font-family: 'Great Vibes', cursive;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-gray-800 flex flex-col justify-between relative">
+
+    <!-- Background Animation Container -->
+    <div class="heart-bg" id="heart-bg"></div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-16 flex flex-col items-center justify-center text-center">
+        
+        <!-- Header Section -->
+        <div class="mb-16 relative">
+            <div class="absolute -top-12 -left-12 text-6xl opacity-30 transform -rotate-12 animate-pulse text-rose-400">💖</div>
+            <div class="absolute -bottom-6 -right-12 text-6xl opacity-30 transform rotate-12 animate-pulse text-rose-400">✨</div>
+            
+            <h1 class="text-5xl md:text-7xl font-black text-rose-600 mb-6 tracking-wide leading-tight drop-shadow-sm">
+                منال عبيدات
+            </h1>
+            <p class="text-2xl md:text-3xl text-rose-400 font-bold mb-4 font-tajawal">أميرة الدلع والرقة</p>
+            <div class="w-32 h-1 bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto rounded-full my-6"></div>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl mb-20">
+            
+            <!-- Card 1: The Charm -->
+            <div class="glass-card p-10 rounded-[2rem] transform transition hover:scale-105 duration-300 hover:shadow-2xl group">
+                <div class="text-6xl mb-6 transition transform group-hover:-translate-y-2">🌸</div>
+                <h3 class="text-2xl font-bold text-gray-700 mb-3">أشطر بنوتة</h3>
+                <p class="text-gray-600 leading-relaxed">ذكاء وجمال اجتمعوا فيكِ، أشطر طالبة بالجامعة وأرق قلب شافته عيوني.</p>
+            </div>
+
+            <!-- Card 2: The Baby -->
+            <div class="glass-card p-10 rounded-[2rem] transform transition hover:scale-105 duration-300 border-2 border-rose-200 hover:shadow-2xl relative overflow-hidden group">
+                <div class="absolute inset-0 bg-rose-50 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                <div class="relative z-10">
+                    <div class="text-6xl mb-6 wiggle">👼🏻</div>
+                    <h3 class="text-2xl font-bold text-rose-500 mb-3">طفلة قلبي</h3>
+                    <p class="text-gray-600 leading-relaxed">بريئة متل الأطفال، وضحكتك بتشفي الروح، الدلوعة اللي ما في منها.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: The Voice (Updated) -->
+            <div class="glass-card p-10 rounded-[2rem] transform transition hover:scale-105 duration-300 hover:shadow-2xl group">
+                <div class="text-6xl mb-6 transition transform group-hover:scale-110">🎶</div>
+                <h3 class="text-2xl font-bold text-gray-700 mb-3">صوتها لحن</h3>
+                <p class="text-gray-600 leading-relaxed">صوتك الدلوع موسيقى، لما تحكي الورد بيفتح والقلب بيدوب من الرقة.</p>
+            </div>
+        </div>
+
+        <!-- Interactive Section: Send Love -->
+        <div class="glass-card p-12 rounded-full max-w-lg w-full mx-auto text-center border border-rose-100 shadow-xl relative overflow-hidden group mb-12">
+            
+            <button onclick="sendLove()" class="bg-gradient-to-r from-rose-400 to-red-400 hover:from-rose-500 hover:to-red-500 text-white font-bold py-5 px-12 rounded-full shadow-lg transform transition active:scale-95 text-xl flex items-center justify-center mx-auto gap-4 group-hover:shadow-rose-300/50">
+                <i class="fas fa-heart animate-pulse"></i>
+                أرسل وردة للدلوعة
+            </button>
+            <p class="mt-4 text-sm text-rose-400 opacity-80">اضغطي هنا لتمطر الدنيا ورود 🌹</p>
+            
+        </div>
+
+        <!-- Love Message Area -->
+        <div class="max-w-3xl bg-white/40 p-10 rounded-3xl shadow-sm border border-rose-50 backdrop-blur-sm">
+            <i class="fas fa-quote-right text-rose-300 text-4xl mb-6 block opacity-50"></i>
+            <p class="text-xl md:text-2xl text-gray-700 leading-loose font-tajawal">
+                يا "منال".. يا أجمل صدفة وأحلى قدر. <br>
+                عيونك حكاية، وصوتك الدلوع حياة تانية. <br>
+                أنتِ مش بس شاطرة بالجامعة، أنتِ شاطرة بخطف القلوب كمان. <br>
+                الله يحمي هالضحكة وتضلي منورة دنيتي يا أحلى طفلة.
+            </p>
+            <div class="mt-6 flex justify-center gap-2 text-rose-500 text-2xl">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-rose-800 font-semibold glass-card mt-auto border-t border-rose-100">
+        <p class="text-lg">صُمم بكل ❤️ خصيصاً للدلوعة منال</p>
+        <p class="mt-2 text-sm text-rose-500 opacity-70 font-tajawal">من إعداد قيس جازي</p>
+    </footer>
+
+    <script>
+        // Floating Hearts Background
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = Math.random() > 0.5 ? '❤' : '💕';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            heart.style.animationDuration = Math.random() * 5 + 8 + 's';
+            
+            document.getElementById('heart-bg').appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 12000);
+        }
+
+        setInterval(createHeart, 400);
+
+        // Send Love Function (Raining Roses)
+        const loveItems = ['🌹', '🌺', '🌷', '💐', '💖', '🥰', '🦋'];
+        
+        function sendLove() {
+            // Trigger roses rain
+            for(let i = 0; i < 35; i++) {
+                setTimeout(() => {
+                    const item = document.createElement('div');
+                    item.classList.add('rose-item');
+                    item.innerText = loveItems[Math.floor(Math.random() * loveItems.length)];
+                    item.style.left = Math.random() * 95 + 'vw';
+                    item.style.top = '-50px';
+                    // Randomize fall speed slightly
+                    item.style.animationDuration = (Math.random() * 3 + 2) + 's'; 
+                    item.style.fontSize = (Math.random() * 1.5 + 1.5) + 'rem';
+                    
+                    document.body.appendChild(item);
+
+                    // Remove after animation
+                    setTimeout(() => {
+                        item.remove();
+                    }, 5000);
+                }, i * 80);
+            }
+
+            // Create a temporary love toast
+            const toast = document.createElement('div');
+            toast.className = 'fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-md px-10 py-6 rounded-2xl shadow-2xl z-50 text-rose-600 font-bold text-2xl border border-rose-200 animate-bounce';
+            toast.innerHTML = 'بحبك يا دلوعة ❤️';
+            document.body.appendChild(toast);
+            
+            setTimeout(() => toast.remove(), 2500);
+        }
+    </script>
+</body>
+</html>
